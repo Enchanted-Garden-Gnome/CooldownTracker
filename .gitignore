@@ -1,0 +1,7 @@
+.screenshots/
+.venv/
+__pycache__/
+*.log
+dist/
+Thumbs.db
+.claude/
