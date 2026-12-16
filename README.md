@@ -1,3 +1,12 @@
+# ⚠️ WARNING: THIS PROJECT WAS VIBE CODED ⚠️
+
+> **This mod was built almost entirely by an AI coding assistant, directed by a human.** It has
+> automated tests and has been checked in the real game, but nobody has reviewed every line by
+> hand. Expect rough edges, and report what breaks: on GitHub or to `@gnome` on the Crab Champions
+> Discord.
+
+---
+
 # Cooldown Tracker
 
 A Crab Champions mod that shows how long is left on your perks and mods with a cooldown. The game
