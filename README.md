@@ -25,7 +25,9 @@ guest it's untested.
 
 1. Install [UE4SS 4.0.0](https://github.com/UE4SS-RE/RE-UE4SS/releases) into the game's
    `CrabChampions/Binaries/Win64` folder.
-2. Copy the `CooldownTracker` folder into `Binaries/Win64/ue4ss/Mods/` (or run `tools/deploy.sh`).
+2. Download `CooldownTracker-<version>.zip` from the
+   [latest release](https://github.com/Enchanted-Garden-Gnome/CooldownTracker/releases/latest), unzip
+   it, and copy its `CooldownTracker` folder into `Binaries/Win64/ue4ss/Mods/`.
 
 To uninstall, delete that folder.
 
@@ -36,8 +38,13 @@ row, names on or off, and whether items that are ready are shown. Restart the ga
 
 ## Development
 
-- `python tests/run.py`: quick tests of the countdown and layout (needs `pip install lupa`).
+- `python tests/run.py`: quick tests of the countdown and layout (needs `pip install -r requirements-dev.txt`).
+- `tools/deploy.sh`: installs the mod from this folder into the game.
 - `tools/game_test.sh [headless]`: plays the lobby and island 1 in the real game with a test mod,
   checks the predicted ready times, takes screenshots, and puts your saves and settings back.
 
 How the countdown works is explained in `CooldownTracker/Scripts/clock.lua`.
+
+**Releases are automatic.** Every push to `main` runs the tests. If `CooldownTracker/Scripts/version.lua`
+has a version that isn't released yet, the zip is built and published too. To release: bump that
+version, add a `## <version>` section to `CHANGELOG.md`, and push.

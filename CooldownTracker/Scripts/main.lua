@@ -71,4 +71,4 @@ RegisterHook("/Script/Engine.PlayerController:ClientRestart", function()
     end)
 end)
 
-log("loaded")
+log(require("version") .. " loaded")
